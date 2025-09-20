@@ -1,0 +1,39 @@
+<!--index.wxml-->
+<!-- 背景容器，只负责铺图 -->
+<!-- 背景容器，只负责铺图 -->
+<view class="page-bg">
+  <!-- 滚动容器，负责内容滚动 -->
+  <scroll-view class="content-scroll" scroll-y>
+    <!-- 顶部 Logo 栏 -->
+    <view class="top-bar">
+      <image class="logo" src="/pages/index/tupian/kwx942.png" mode="aspectFit"/>
+      <text class="brand">扩扩帮</text>
+    </view>
+
+    <!-- 居中主卡片 -->
+    <view class="card">
+      <view class="header-row">
+        <image class="avatar" src="{{avatarUrl}}" bindtap="changeAvatar"/>
+        <text class="nickname">{{nickname}}</text>
+        <button class="change-btn" size="mini" bindtap="changeAvatar">更换头像</button>
+      </view>
+
+      <view class="func-row">
+        <view class="icon-btn" bindtap="askHelp">
+          <image class="icon-bg" src="/pages/index/tupian/kwx940.png" mode="aspectFill"/>
+          <text class="btn-txt">可求助好友</text>
+        </view>
+
+        <view class="icon-btn" bindtap="offerHelp">
+          <image class="icon-bg" src="/pages/index/tupian/kwx940.png" mode="aspectFill"/>
+          <text class="btn-txt">可提供帮助</text>
+        </view>
+
+        <view class="icon-btn" bindtap="getLike">
+          <image class="icon-bg" src="/pages/index/tupian/kwx940.png" mode="aspectFill"/>
+          <text class="btn-txt">获得点赞</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>
